@@ -1,0 +1,63 @@
+expense_id,expense_date,category,subcategory,amount,payment_mode,description
+1,2026-01-02,Food,Groceries,850,UPI,Weekly groceries
+2,2026-01-04,Travel,Metro,120,Card,Metro recharge
+3,2026-01-05,Education,Books,650,UPI,Course book
+4,2026-01-07,Food,Restaurant,420,Cash,Lunch
+5,2026-01-09,Shopping,Clothing,1200,Card,T-shirt
+6,2026-01-12,Bills,Mobile,299,UPI,Mobile recharge
+7,2026-01-14,Travel,Auto,180,Cash,Local travel
+8,2026-01-17,Food,Groceries,920,UPI,Groceries
+9,2026-01-19,Entertainment,Movies,500,UPI,Movie ticket
+10,2026-01-22,Education,Stationery,240,Cash,Notebook and pens
+11,2026-01-25,Bills,Internet,699,UPI,Internet bill
+12,2026-01-28,Food,Restaurant,350,Card,Dinner
+13,2026-02-01,Food,Groceries,980,UPI,Groceries
+14,2026-02-03,Travel,Metro,150,Card,Metro recharge
+15,2026-02-05,Education,Online Course,999,Card,Learning course
+16,2026-02-08,Shopping,Accessories,450,UPI,Accessories
+17,2026-02-10,Bills,Mobile,299,UPI,Mobile recharge
+18,2026-02-12,Food,Restaurant,520,Cash,Lunch with friends
+19,2026-02-15,Travel,Auto,210,Cash,Auto fare
+20,2026-02-18,Health,Pharmacy,320,UPI,First-aid items
+21,2026-02-20,Food,Groceries,1100,UPI,Groceries
+22,2026-02-23,Entertainment,Games,300,UPI,Game
+23,2026-02-25,Bills,Electricity,780,UPI,Electricity bill
+24,2026-02-27,Food,Restaurant,480,Card,Dinner
+25,2026-03-01,Food,Groceries,1050,UPI,Groceries
+26,2026-03-03,Travel,Metro,150,Card,Metro recharge
+27,2026-03-05,Education,Stationery,390,Cash,Stationery
+28,2026-03-07,Shopping,Clothing,1450,Card,Clothing
+29,2026-03-09,Food,Restaurant,620,UPI,Lunch
+30,2026-03-11,Bills,Mobile,299,UPI,Mobile recharge
+31,2026-03-13,Travel,Auto,240,Cash,Auto fare
+32,2026-03-15,Health,Pharmacy,410,UPI,Pharmacy
+33,2026-03-17,Food,Groceries,1250,UPI,Groceries
+34,2026-03-19,Entertainment,Movies,650,UPI,Movie
+35,2026-03-21,Bills,Internet,699,UPI,Internet bill
+36,2026-03-24,Food,Restaurant,560,Card,Dinner
+37,2026-03-26,Travel,Cab,350,UPI,Cab ride
+38,2026-03-28,Education,Books,780,UPI,Reference book
+39,2026-04-02,Food,Groceries,1150,UPI,Groceries
+40,2026-04-04,Travel,Metro,150,Card,Metro recharge
+41,2026-04-06,Education,Online Course,799,Card,Course
+42,2026-04-08,Food,Restaurant,590,Cash,Lunch
+43,2026-04-10,Bills,Mobile,299,UPI,Mobile recharge
+44,2026-04-12,Shopping,Accessories,680,UPI,Accessories
+45,2026-04-15,Travel,Auto,260,Cash,Auto fare
+46,2026-04-18,Health,Pharmacy,250,UPI,Pharmacy
+47,2026-04-20,Food,Groceries,1320,UPI,Groceries
+48,2026-04-22,Entertainment,Subscription,199,Card,Subscription
+49,2026-04-25,Bills,Electricity,820,UPI,Electricity bill
+50,2026-04-28,Food,Restaurant,640,Card,Dinner
+51,2026-05-02,Food,Groceries,1280,UPI,Groceries
+52,2026-05-04,Travel,Metro,150,Card,Metro recharge
+53,2026-05-06,Education,Stationery,310,Cash,Stationery
+54,2026-05-08,Food,Restaurant,710,UPI,Lunch
+55,2026-05-10,Bills,Mobile,299,UPI,Mobile recharge
+56,2026-05-12,Shopping,Clothing,1750,Card,Clothing
+57,2026-05-15,Travel,Auto,280,Cash,Auto fare
+58,2026-05-18,Health,Pharmacy,360,UPI,Pharmacy
+59,2026-05-20,Food,Groceries,1400,UPI,Groceries
+60,2026-05-23,Entertainment,Movies,550,UPI,Movie
+61,2026-05-25,Bills,Internet,699,UPI,Internet bill
+62,2026-05-28,Food,Restaurant,680,Card,Dinner

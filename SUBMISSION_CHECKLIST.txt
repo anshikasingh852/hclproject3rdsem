@@ -1,0 +1,8 @@
+SUBMISSION CHECKLIST
+1. Fill in student name, roll number, department and section in Project_Report.docx and Project_Presentation.pptx.
+2. Complete and save your Power BI dashboard as Expense_Dashboard.pbix.
+3. Take screenshots of the dashboard and Python output.
+4. Include the Oracle SQL scripts; run them only if your instructor requires Oracle execution evidence.
+5. Submit the project folder/ZIP plus the PBIX file and screenshots if required.
+
+IMPORTANT: The PBIX dashboard is not included; create it in Power BI Desktop using the included CSV files and powerbi/DASHBOARD_GUIDE.md.
